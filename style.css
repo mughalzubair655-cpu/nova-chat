@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=DM+Sans:wght@400;500;700&display=swap');
+.stApp{background:radial-gradient(900px 500px at 80% -10%,#3b2a6e 0,transparent 60%),#15122B;font-family:'DM Sans',sans-serif}
+h1,h2,h4{font-family:'Bricolage Grotesque',sans-serif!important;letter-spacing:-.02em}
+header[data-testid="stHeader"]{background:transparent}
+[data-testid="stSidebar"]{background:#100E22;border-right:1px solid #2E2856}
+.stButton button,.stDownloadButton button{border-radius:12px;border:1px solid #3A3370;transition:border-color .2s}
+.stButton button:hover,.stDownloadButton button:hover{border-color:#FF7A59}
+.stButton button[kind="primary"]{background:linear-gradient(100deg,#FF7A59,#E8508B);border:0;color:#fff}
+[data-testid="stChatMessage"]{background:#1F1B3Dcc;border:1px solid #2E2856;border-radius:6px 20px 20px 20px;padding:1rem}
+[data-testid="stChatMessage"] img{border-radius:14px}
+.hero{padding:3rem 0 2rem}
+.hero h1{font-size:clamp(2.2rem,6vw,3.6rem);line-height:1.05;max-width:12ch}
+.hero p{color:#B9B2DD;max-width:48ch}
+.wave{display:flex;align-items:center;gap:5px;height:64px;margin-bottom:1rem}
+.wave i{width:6px;border-radius:6px;background:linear-gradient(#FF7A59,#8B6CFF);height:calc(12px + mod(var(--n)*17,48)*1px);animation:pulse 1.6s ease-in-out calc(var(--n)*-.11s) infinite}
+@keyframes pulse{50%{transform:scaleY(.4)}}
+@media(prefers-reduced-motion:reduce){.wave i{animation:none}}

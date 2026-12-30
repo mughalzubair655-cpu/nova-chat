@@ -1,1 +1,7 @@
 
+[theme]
+base="dark"
+primaryColor="#FF7A59"
+backgroundColor="#15122B"
+secondaryBackgroundColor="#1F1B3D"
+textColor="#F2EFFF"
